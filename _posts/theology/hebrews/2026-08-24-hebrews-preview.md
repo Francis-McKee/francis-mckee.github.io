@@ -9,7 +9,7 @@ Hebrews (Preview)
 
 <br>
 
-**Date:** 60-95 AD  
+**Date:** 60-70 AD  
 **Author:** Unknown (Hellenistic Jewish Christian)  
 **Audience:** Jewish Christians  
 
