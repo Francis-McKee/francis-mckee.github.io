@@ -1,7 +1,7 @@
 ---
 layout: post
 category: quotes
-title: Habakkuk 2:4
+title: The Righteous Shall Live by Faith
 date: 2026-11-30
 comments: true
 ---
