@@ -25,9 +25,6 @@ With the destruction of the Second Temple in Jerusalem by the Romans in 70 AD, t
 
 The rabbis believed that Judaism would continue through individual obedience to the Torah: with prayer and good deeds replacing Temple sacrifices. The Jewish author of Hebrews is making the same case using Jesus: in Christ, we also no longer have a need for sacrifice in the physical Temple.
 
-It's not that Jesus came and did something new, but Jesus is a better version of everything Jews already hold dear in the Levitical system. Time and time again, the Jewish author of Hebrews keeps saying that what the Jews experienced in the Levitical system was a wonderful thing, but now that the Temple has been destroyed, the Jews need not fret, because Jesus has given them something even better.
-
 ## References
-1. [Spiros Zodhiates (Editor), *The Hebrew - Greek Key Study Bible: King James Version* (2008)](https://a.co/d/0iUPRrzW)
-2. [When Was Each Book of the Bible Written? - Bible Gateway](https://www.biblegateway.com/learn/bible-101/about-the-bible/when-was-the-bible-written/)
-3. [The BEMA Podcast, Episode 165: Hebrews - Running a Better Race](https://podcasts.apple.com/us/podcast/the-bema-podcast/id1148115183?i=1000472493089)
+1. [When Was Each Book of the Bible Written? - Bible Gateway](https://www.biblegateway.com/learn/bible-101/about-the-bible/when-was-the-bible-written/)
+2. [The BEMA Podcast, Episode 165: Hebrews - Running a Better Race](https://podcasts.apple.com/us/podcast/the-bema-podcast/id1148115183?i=1000472493089)
