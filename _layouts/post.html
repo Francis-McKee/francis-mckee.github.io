@@ -14,7 +14,12 @@ layout: default
 
 </head>
 
-<i class="fa-solid fa-arrow-left"></i> <a href="/blog.html"> Back to blog </a>
+{% if page.url contains '/blog/' %}
+  {% assign book = page.url | split: '/' | slice: 2, 1 | first %}
+  <i class="fa-solid fa-arrow-left"></i> <a href="/theology/{{ book }}/"> Back to {{ book | capitalize }} </a>
+{% else %}
+  <i class="fa-solid fa-arrow-left"></i> <a href="/blog.html"> Back to blog </a>
+{% endif %}
 
 <h1>{{ page.title }}</h1>
 
