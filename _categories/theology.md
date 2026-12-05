@@ -18,6 +18,7 @@ There are no advertisements, and I do not earn income from Amazon affiliate link
 * [Exodus]({{ '/theology/exodus/' | relative_url }})
 * [Leviticus]({{ '/theology/leviticus/' | relative_url }})
 * [Numbers]({{ '/theology/numbers/' | relative_url }})
+* [Deuteronomy]({{ '/theology/deuteronomy/' | relative_url }})
 * [Romans]({{ '/theology/romans/' | relative_url }})
 * [Galatians]({{ '/theology/galatians/' | relative_url }})
 * [Hebrews]({{ '/theology/hebrews/' | relative_url }})

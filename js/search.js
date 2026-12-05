@@ -47,6 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "exodus",
       "leviticus",
       "numbers",
+      "deuteronomy",
       "romans",
       "galatians",
       "hebrews"
