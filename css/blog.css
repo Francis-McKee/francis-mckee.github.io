@@ -1,7 +1,7 @@
 /* blog.html CSS */
 
 main a { 
-    text-decoration: underline;
+    text-decoration: none;
     color: #9C8B7E;
 }
 
@@ -66,14 +66,15 @@ h1 {
   font-size: 16px;
   color: white;
   background-color: #555;
-  text-decoration: underline;
+  text-decoration: none;
   border: none;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.3s ease, text-decoration 0.3s ease;
 }
 
 #book-filter button:hover {
   background-color: #9C8B7E;
+  text-decoration: underline;
 }
 
 #book-filter button:focus-visible {
@@ -136,7 +137,7 @@ mark {
 
 .tags {
     display: inline-block;
-    text-decoration: underline;
+    text-decoration: none;
     margin: 0;
 }
 
