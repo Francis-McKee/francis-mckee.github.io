@@ -25,9 +25,9 @@ The form of the book of Deuteronomy is very similar to that of other ancient Suz
 It is remarkable to note that this structure is mirrored precisely in the book of Deutronomy. The entire book is structured as an extended covenant:
 
 **Deuteronomy as Covenant:**
-* **Preamble:** Deuteronomy 1a
-* **Historical Summary:** Deuteronomy 1b-4
-* **Stipulations:** Deuteronomy 5-26
+* **Preamble:** Deuteronomy 1:1-5
+* **Historical Summary:** Deuteronomy 1:6 - 4
+* **Stipulations:** Deuteronomy 5 - 26
 * **Rewards:** Deuteronomy 28a
 * **Punishments:** Deuteronomy 28b
 * **Conclusion:** Deuteronomy 32
