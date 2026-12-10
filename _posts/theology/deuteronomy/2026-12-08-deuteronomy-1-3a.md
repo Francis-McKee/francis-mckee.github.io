@@ -80,7 +80,8 @@ To these three groups (J, E, and P), modern Bible scholars add "D", the Deuteron
 
 Some think that the D-tellers worked about the same time as the P-tellers. Some say their work was later and was based on the first four books of the Torah. Some say that their work was earlier, before the time of the P-tellers. All of these ideas may be correct - the making of Deuteronomy may have come before, during, and after the collecting of the other books of Torah.
 
-It is important to remember that knowing who wrote parts of the Torah (the "tellers") sometimes helps us understand the Torah better, but it does not change the Torah. 
+It is important to remember that knowing who wrote parts of the Torah (the "tellers") sometimes helps us understand the Torah better, but it does not change the fact that the Torah is inspired by God.
 
 ## References
 1. [Rabbi Seymour Rossel, *The Torah Portion-by-Portion* (2007)](https://a.co/d/boaYc5X)
+2. [Documentary Hypothesis - Wikipedia](https://en.wikipedia.org/wiki/Documentary_hypothesis)
