@@ -9,9 +9,9 @@ Matthew (Preview)
 
 <br>
 
-**Date:** After 70 AD
-**Author:** Matthew (a Jewish disciple of Jesus)
-**Audience:** Jews 
+**Date:** After 70 AD  
+**Author:** Matthew (a Jewish disciple of Jesus)  
+**Audience:** Jews  
 
 Matthew left his occupation as a tax collector for the Roman government in order to follow Jesus, before becoming one of the Twelve Apostles. He was an eyewitness of Jesus' ministry on earth.
 
