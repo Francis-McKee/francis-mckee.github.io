@@ -62,6 +62,6 @@ The gospel is much bigger than the death of Jesus or one moment in history! The 
 This gospel fits the narrative we have seen throughout the entire Bible: the gospel of the Kingdom of Empire vs. the gospel of the Kingdom of Shalom.
 
 ## References
-1. [Rabbi Seymour Rossel, *The Torah Portion-by-Portion* (2007)](https://a.co/d/boaYc5X)
+1. [The BEMA Podcast, Episode 83: Gospel Narrative](https://podcasts.apple.com/us/podcast/the-bema-podcast/id1148115183?i=1000448555209)
 2. gospel = [*euaggelion*](https://biblehub.com/greek/2098.htm)
 3. [Priene calendar inscription - Wikipedia](https://en.wikipedia.org/wiki/Priene_calendar_inscription)
