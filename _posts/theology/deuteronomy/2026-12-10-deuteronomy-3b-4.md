@@ -42,3 +42,6 @@ If the people do forget the Lord and make idols, the Lord promises to destroy th
 The first sermon ends with Moses telling how he set aside three cities of refuge on the "other side" of the Jordan River. In all, there were six "cities of refuge" where a person who accidentally killed someone could find safety (see [Numbers 35]({{ '/blog/numbers/35' | relative_url }})).
 
 > Deut. 4:44-46 (NASB) - "Now this is the Law which Moses set before the sons of Israel; these are the testimonies and the statutes, and the ordinances which Moses spoke to the sons of Israel, when they came out of Egypt, across the Jordan, in the valley opposite Beth-peor, in the land of Sihon king of the Amorites who lived in Heshbon, whom Moses and the sons of Israel defeated when they came out of Egypt."
+
+## References
+1. [Rabbi Seymour Rossel, *The Torah Portion-by-Portion* (2007)](https://a.co/d/boaYc5X)

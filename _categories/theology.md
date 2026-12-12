@@ -13,12 +13,23 @@ This category functions as a content curation library from my personal studies. 
 
 There are no advertisements, and I do not earn income from Amazon affiliate links or any similar referral program in these posts. If these notes have been helpful and you'd like to support this work, you can do so [here](https://buymeacoffee.com/francismckee). There is no obligation, and all content will remain freely available.
 
-## Books
+## Bible
+
+### Old Testament (Covenant)
+
+Torah:
 * [Genesis]({{ '/theology/genesis/' | relative_url }})
 * [Exodus]({{ '/theology/exodus/' | relative_url }})
 * [Leviticus]({{ '/theology/leviticus/' | relative_url }})
 * [Numbers]({{ '/theology/numbers/' | relative_url }})
 * [Deuteronomy]({{ '/theology/deuteronomy/' | relative_url }})
+
+### New Testament (Covenant)
+
+Gospels:
+* [Matthew]({{ '/theology/matthew/' | relative_url }})
+
+Letters:
 * [Romans]({{ '/theology/romans/' | relative_url }})
 * [Galatians]({{ '/theology/galatians/' | relative_url }})
 * [Hebrews]({{ '/theology/hebrews/' | relative_url }})

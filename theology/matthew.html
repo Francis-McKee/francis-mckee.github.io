@@ -1,0 +1,29 @@
+---
+layout: default
+title: Matthew
+permalink: /theology/matthew/
+---
+<link rel="stylesheet" href="/css/category.css" type="text/css">
+
+<i class="fa-solid fa-arrow-left"></i> <a href="{{ '/categories/theology/' | relative_url }}"> Back </a>
+
+
+<h1> Matthew </h1>
+
+<ul>
+
+    {% assign matthew_posts = site.posts | sort: "date" %}
+
+    {% for post in matthew_posts %}
+
+        {% if post.path contains "_posts/theology/matthew/" %}
+
+            <li>
+                <a href="{{ post.url }}">{{ post.title }}</a> {% if post.description %} - {{ post.description }} {% endif %}
+            </li>
+
+        {% endif %}
+
+    {% endfor %}
+
+</ul>
