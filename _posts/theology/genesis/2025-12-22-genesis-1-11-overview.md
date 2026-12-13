@@ -19,21 +19,21 @@ Preface - Genesis 1-11
 * Creation - Genesis 1
 * Adam and Eve - Genesis 2-3
 * Cain and Abel - Genesis 4
-* Geneology - Genesis 5
+* Genealogy - Genesis 5
 * The Flood - Genesis 6-9a
 * Noah's Curse - Genesis 9b-10
 * Tower of Babel - Genesis 11a
-* Geneology - Genesis 11b
+* Genealogy - Genesis 11b
 
 It might be easier to see this way...
 * A: Creation - *ruach*, be fruitful and multiply, Sabbath rest
 * B: Adam and Eve - garden, fruit, nakedness, covering the nakedness, curse
 * C: Cain and Abel - sacrifices/offerings to Heaven, Cain cursed to wander, acquiring flocks and crops
-* D: Geneology
+* D: Genealogy
 * A': The Flood - *ruach*, be fruitful and multiply, Sabbath rest
 * B': Noah's Curse - vineyard, fruit, nakedness, covering the nakedness, curse
 * C': Tower of Babel - tower to Heaven, the people are scattered, acquiring brick and slime
-* D': Geneology
+* D': Genealogy
 
 The Preface (Genesis 1-11) is a chiasm!
 
