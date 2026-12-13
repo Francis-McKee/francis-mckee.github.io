@@ -17,7 +17,7 @@ This word was not created by our biblical authors, but was used centuries before
 gospel = Strong’s Concordance [2098]
 * good news
 
-One example is the gospel of Caesar Augustus. In the ancient city of Priene, in Turkey, archeologists found an inscription on two stones, which announces the birth of Augustus:
+One example is the gospel of Caesar Augustus. In the ancient city of Priene, in Turkey, archaeologists found an inscription on two stones, which announces the birth of Augustus:
 
 "Since Providence, which has ordered all things and is deeply interested in our life, has set in most perfect order by giving us Augustus, whom she filled with virtue that he might benefit humankind, **sending him as a savior**, both for us and for our descendants, that he might end war and arrange all things, and since he, Caesar, by his appearance (excelled even our anticipations), surpassing all previous benefactors, and not even leaving to posterity any hope of surpassing what he has done, and since **the birthday of the god Augustus** was the beginning of the good tidings [*euaggelion*] for the world that came by reason of him".
 
