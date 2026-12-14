@@ -11,7 +11,7 @@ The Shema Prayer
 
 <br>
 
-Moses now teaches the Israelites what the Lord taught him, the words of the *Shema*.In time, these words would become the single most important statement of Jewish belief. Here these words explain the meaning of the first commandment, "You shall have no other gods besides Me" ([Deuteronomy 5]({{ '/blog/deuteronomy/5' | relative_url }})):
+Moses now teaches the Israelites what the Lord taught him, the words of the *Shema*. In time, these words would become the single most important statement of Jewish belief. Here these words explain the meaning of the first commandment, "You shall have no other gods besides Me" ([Deuteronomy 5]({{ '/blog/deuteronomy/5' | relative_url }})):
 
 > Deut. 5:4 (NASB) - "Hear, Israel! The Lord is our God, the Lord is one!"
 
